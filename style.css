@@ -1,0 +1,75 @@
+body {
+  font-family: 'Vazir', sans-serif;
+  background-color: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+header {
+  background-color: #3A7CA5;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+nav {
+  background-color: #2f6b8e;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.search-box {
+  margin: 30px auto;
+  text-align: center;
+}
+input[type="text"] {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.categories {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+.category {
+  background-color: #e0ecf5;
+  padding: 20px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.category:hover {
+  background-color: #d0e4f0;
+}
+.grade-buttons {
+  text-align: center;
+  margin-top: 60px;
+}
+
+.grade-btn {
+  font-size: 20px;
+  padding: 18px 40px;
+  margin: 15px;
+  background-color: #1899d4;
+  color: white;
+  border: 3px solid #a3d4ff; /* آبی روشن دور دکمه */
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.grade-btn:hover {
+  background-color: #005fa3;
+  border-color: #66bfff;
+}
